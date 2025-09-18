@@ -16,7 +16,7 @@ public class Member {
     private String name;
 
     //    (fetch = FetchType.LAZY)
-    @ManyToOne
+    @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "team_id")
     private Team team;
 
